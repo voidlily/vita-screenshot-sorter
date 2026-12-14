@@ -5,6 +5,8 @@ vita, because the vita sorts its screenshots in an annoying way by default
 
 only tested on linux, should work fine on mac, windows i have no clue
 
+no ai <3
+
 ## help
 
 Vita screenshots have a very "interesting" naming scheme
