@@ -25,7 +25,8 @@ folder, append numbers to the end to resolve collisions.
 
 pull `ux0:/picture/SCREENSHOT` off your vita using vitashell
 
-i like to put the SCREENSHOT folder in /tmp, so `/tmp/SCREENSHOT` is the default
+i like to put the SCREENSHOT folder in the project root, so `SCREENSHOT/` is the
+default
 
 ``` sh
 uv run screenshots

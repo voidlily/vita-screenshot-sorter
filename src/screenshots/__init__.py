@@ -6,7 +6,7 @@ import typer
 app = typer.Typer()
 
 @app.command()
-def main(input_dir: str="/tmp/SCREENSHOT"):
+def main(input_dir: str="SCREENSHOT/"):
     """Vita screenshots have a very "interesting" naming scheme
 
     ux0:/picture/SCREENSHOT/gf/Ciel nosurge_3.png
